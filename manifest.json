@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-update",
+  "name": "Obsidian Update",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Update all plugins and themes from command palette or via URI",
+  "author": "joelazar",
+  "authorUrl": "https://github.com/joelazar",
+  "isDesktopOnly": false
+}
